@@ -10,13 +10,14 @@ End-to-end production-style ML workflow on Databricks demonstrating:
 - CI/CD ready structure
 
 ## Status
-- [ ] Bronze table
-- [ ] Silver table
-- [ ] Feature / Gold table
-- [ ] Training + MLflow
-- [ ] Model promotion
-- [ ] Batch scoring
+- [x] Bronze table
+- [x] Silver table
+- [x] Gold / feature table
+- [x] Training + MLflow registration
+- [x] Champion alias
+- [x] Batch scoring
 - [ ] CI/CD
+- [ ] Monitoring / validation gate
 
 ## Dataset
 TBD (Telco Churn or NASA Turbofan)
