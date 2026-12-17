@@ -16,8 +16,9 @@ End-to-end production-style ML workflow on Databricks demonstrating:
 - [x] Training + MLflow registration
 - [x] Champion alias
 - [x] Batch scoring
-- [ ] CI/CD
-- [ ] Monitoring / validation gate
+- [x] Databricks job
+- [x] Validation gate
+- [x] Basic CI
 
 ## Dataset
 TBD (Telco Churn or NASA Turbofan)
